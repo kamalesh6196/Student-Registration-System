@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration form</title>
+</head>
+
+<body>
+    <header>
+        <h1>Student Registration Form</h1>
+        <p>Add student details, edit student details, view student details and also delete details from the existing
+            list</p>
+    </header>
+    <main>
+        <section>
+            <h2>Register students</h2>
+            <form class="submitform">
+                <div class="form-group">
+                    <label for="name">Student Name:</label>
+                    <input type="text" id="name" placeholder="Enter student Name">
+                </div>
+                <div class="form-group">
+                    <label for="StudentId">Student ID:</label>
+                    <input type="text" id="StudentId" placeholder="Enter student ID">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="name" placeholder="Enter Email ID">
+                </div>
+                <div class="form-group">
+                    <label for="contact">Contact No:</label>
+                    <input type="text" id="name" placeholder="Enter student Contact no">
+                </div>
+                <button class="submit-btn">Add Student</button>
+
+            </form>
+        </section>
+        <section class="display-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Student ID</th>
+                        <th>Email</th>
+                        <th>contact</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody  id="studentTableBody">
+
+                </tbody>
+
+            </table>
+        </section>
+    </main>
+</body>
+
+</html>
