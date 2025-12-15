@@ -6,8 +6,11 @@ let contact=document.getElementById("contact")
 let studentTableBody=document.getElementById("studentTableBody")
 let submit_btn=document.querySelector(".submit-btn")
 
-//An array for storing student objects 
-let students=[]
+//getting students fro local storage if exists
+let students=JSON.parse(localStorage.getItem("students"))||[]
+
+//displaying students on page load
+AddToTablebody()
 
 //editing variables
 let IsEdit=false
@@ -40,13 +43,19 @@ form.addEventListener("submit",function(event){
        students.push(student)
     }
     
-    
+    saveToLocalStorage()
     // Adding the value from students to table body
     AddToTablebody()
     
     // reset form
     form.reset()
 })
+//saving students data to local storage
+  function saveToLocalStorage(){
+    localStorage.setItem("students",JSON.stringify(students
+
+    ))
+  }
 //validating from inputs before adding to table
 function Isvalidation(){
    let NameValue=Name.value.trim()
@@ -113,5 +122,6 @@ function EditStudent(index){
  //deleting student records
  function DeleteStudent(index){
     students.splice(index,1)
+    saveToLocalStorage()
     AddToTablebody()
  }
