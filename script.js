@@ -67,11 +67,11 @@ function Isvalidation(){
     return false
    }
    if(idvalue===""||isNaN(idvalue)){
-    alert("student id should not be must contain only numbers")
+    alert("Student ID must contain only numbers and also it should not be empty")
     return false
    }
    let emailregex=/^[^\s@]+@[^\s@]+\.[\s@]+$/
-   if(emailregex.test(emailvalue)){
+   if(!emailregex.test(emailvalue)){
     alert("please enter a valid email address")
     return false
    }
