@@ -1,0 +1,125 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+    color: black;
+    line-height: 1.5;
+    padding: 20px;
+}
+header{
+    text-align: center;
+    margin-bottom: 30px;
+}
+header h1{
+    color: darkblue;
+    margin-bottom: 10px;
+}
+header p{
+    color: dimgray;
+}
+/*--------------Main layout------------- */
+main{
+    max-width: 1100px;
+    margin: auto;
+}
+/* -------------Form section-------------- */
+
+.form-section{
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px gray;
+}
+
+.form-section h2{
+    color: darkgreen;
+    margin-bottom: 15px;
+    /* text-align: center; */
+}
+.form-group{
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+}
+
+.form-group label{
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: black;
+}
+.form-group input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    font-size: 14px;
+}
+.form-group input:focus {
+    outline: none;
+    border-color: blue;
+}
+/* Button */
+form button {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover {
+    background-color: darkblue;
+}
+/* ---------------Display Section----------------- */
+.display-section{
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px gray;
+}
+
+.display-section h2{
+    color: darkgreen;
+    /* text-align: center; */
+    margin-bottom: 15px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+     padding: 10px;
+     text-align: left;
+     border: 1px solid grey;
+}
+tbody tr:hover{
+    background-color: blue;;
+}
+/* -------scrollable Table body------------- */
+.display-section{
+    max-height: 400px;
+    overflow-y: auto;
+}
+/* ----------Responsive design -------------- */
+/* ----mobile----- */
+@media (max-width: 640px){
+    body{
+        padding: 10px;
+    }
+    th,td{
+        font-size: 12px
+    }
+    form button{
+        width: 100%;
+    }
+}
+/* -----tablet------- */
+ @media (min-width: 641px) and (max-width: 1024){
+    main{
+        max-width: 90%;
+    }
+ }
