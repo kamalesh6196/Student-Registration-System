@@ -15,6 +15,11 @@ let EditIndex=null
 
 form.addEventListener("submit",function(event){
     event.preventDefault();
+
+    //Checking for validation
+    if(!Isvalidation()){
+        return
+    }
     
     let student={
         name: Name.value,
@@ -42,6 +47,34 @@ form.addEventListener("submit",function(event){
     // reset form
     form.reset()
 })
+//validating from inputs before adding to table
+function Isvalidation(){
+   let NameValue=Name.value.trim()
+   let idvalue=StudentID.value.trim()
+   let emailvalue=email.value.trim()
+   let contactvalue=contact.value.trim()
+
+   let nameRegex=/^[A-Za-z\s]+$/
+   if(NameValue===""||!nameRegex.test(NameValue)){
+    alert("name cannot be empty and contains only characters")
+    return false
+   }
+   if(idvalue===""||isNaN(idvalue)){
+    alert("student id should not be must contain only numbers")
+    return false
+   }
+   let emailregex=/^[^\s@]+@[^\s@]+\.[\s@]+$/
+   if(emailregex.test(emailvalue)){
+    alert("please enter a valid email address")
+    return false
+   }
+   if(isNaN(contactvalue) || contactvalue.length<10){
+    alert("contact number should be atleast 10 digits and must contains only numbers")
+    return false
+   }
+   //if it passes all validations
+   return true
+}
 
 function AddToTablebody(){
      studentTableBody.innerHTML=""
