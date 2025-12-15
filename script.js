@@ -52,9 +52,7 @@ form.addEventListener("submit",function(event){
 })
 //saving students data to local storage
   function saveToLocalStorage(){
-    localStorage.setItem("students",JSON.stringify(students
-
-    ))
+    localStorage.setItem("students",JSON.stringify(students))
   }
 //validating from inputs before adding to table
 function Isvalidation(){
@@ -95,9 +93,9 @@ function AddToTablebody(){
            <td>${student.id}</td>
            <td>${student.email}</td>
            <td>${student.contact}</td>
-           <td>
-               <button onclick="EditStudent(${index})">Edit</button>
-               <button onclick="DeleteStudent(${index})">Delete</button>
+           <td class="action">
+               <button class="btn edit-btn" onclick="EditStudent(${index})">Edit</button>
+               <button class="btn delete-btn" onclick="DeleteStudent(${index})">Delete</button>
            </td>
         `
         studentTableBody.appendChild(row)
