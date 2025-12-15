@@ -119,6 +119,8 @@ function EditStudent(index){
 
  //deleting student records
  function DeleteStudent(index){
+    if(!confirm("Are you sure you want to delete this student Record?"))return
+
     students.splice(index,1)
     saveToLocalStorage()
     AddToTablebody()
